@@ -1,0 +1,28 @@
+# WordPress Plugin .gitignore
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# WordPress specific
+wp-config.php
+.htaccess
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
